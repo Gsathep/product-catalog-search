@@ -1,0 +1,15 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: product-catalog-search
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/product_catalog}
+      auto-index-creation: true
+
+app:
+  seed:
+    enabled: ${APP_SEED_ENABLED:true}
+    generated-count: ${APP_SEED_GENERATED_COUNT:50000}

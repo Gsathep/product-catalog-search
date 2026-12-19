@@ -1,0 +1,191 @@
+:root {
+  --catalog-bg: #f8fafc;
+  --catalog-surface: #ffffff;
+  --catalog-border: #e2e8f0;
+  --catalog-border-strong: #cbd5e1;
+  --catalog-text: #0f172a;
+  --catalog-muted: #64748b;
+  --catalog-accent: #2563eb;
+  --catalog-accent-hover: #1d4ed8;
+  --catalog-accent-soft: #eff6ff;
+  --catalog-focus-ring: rgba(37, 99, 235, 0.16);
+}
+
+body.catalog-body {
+  background-color: var(--catalog-bg);
+  color: var(--catalog-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.catalog-title {
+  font-size: 1.625rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--catalog-text);
+}
+
+.catalog-subtitle {
+  font-size: 0.95rem;
+  color: var(--catalog-muted);
+}
+
+.catalog-card {
+  background-color: var(--catalog-surface);
+  border: 1px solid var(--catalog-border);
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.catalog-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 0.375rem;
+}
+
+.catalog-control {
+  border-color: var(--catalog-border-strong);
+  border-radius: 8px;
+  min-height: 2.5rem;
+  font-size: 0.9375rem;
+  color: var(--catalog-text);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.catalog-control:hover {
+  border-color: #94a3b8;
+}
+
+.catalog-control:focus {
+  border-color: var(--catalog-accent);
+  box-shadow: 0 0 0 3px var(--catalog-focus-ring);
+}
+
+.catalog-reset-btn {
+  min-height: 2.5rem;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  border-color: var(--catalog-border-strong);
+  color: #334155;
+  background-color: var(--catalog-surface);
+}
+
+.catalog-reset-btn:hover:not(:disabled) {
+  background-color: #f1f5f9;
+  border-color: #94a3b8;
+  color: var(--catalog-text);
+}
+
+.catalog-reset-btn:disabled {
+  opacity: 0.55;
+}
+
+.catalog-table {
+  margin-bottom: 0;
+}
+
+.catalog-table thead th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--catalog-border);
+  padding: 0.75rem 1rem;
+  white-space: nowrap;
+}
+
+.catalog-table tbody td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.catalog-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.catalog-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.catalog-id {
+  font-size: 0.8125rem;
+  color: var(--catalog-muted);
+  white-space: nowrap;
+}
+
+.catalog-name {
+  font-weight: 600;
+  color: var(--catalog-text);
+}
+
+.catalog-price {
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  color: var(--catalog-text);
+  white-space: nowrap;
+}
+
+.catalog-badge {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+
+.catalog-badge-tools {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+
+.catalog-badge-electronics {
+  background-color: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+}
+
+.catalog-badge-office {
+  background-color: #f1f5f9;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+}
+
+.catalog-page-btn {
+  border-radius: 7px;
+  font-weight: 500;
+  padding: 0.35rem 0.85rem;
+  border-color: var(--catalog-border-strong);
+  color: var(--catalog-accent);
+  background-color: var(--catalog-surface);
+}
+
+.catalog-page-btn:hover:not(:disabled) {
+  background-color: var(--catalog-accent-soft);
+  border-color: var(--catalog-accent);
+  color: var(--catalog-accent-hover);
+}
+
+.catalog-page-btn:disabled {
+  color: #94a3b8;
+  border-color: var(--catalog-border);
+  background-color: #f8fafc;
+}
+
+.catalog-page-active {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  background-color: var(--catalog-accent);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.8125rem;
+}
